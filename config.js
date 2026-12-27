@@ -1,3 +1,3 @@
-export const WEBHOOK = 'https://discord.com/api/webhooks/1584337164253270158/JvWlzNDJmNWtqffAbieEvCm2G_QaNreoLSFbtZ64ttxIiOccBHk8Myr1Zkoe3EEfFnNH';
+export const WEBHOOK = 'https://discord.com/api/webhooks/1586627885186293882/dtXPSfJ0RMVe2XLVE1SYEwakJH-RrsIJ56GntC9YLJDXyQ4cDn4_pyU4ZmnepaOj08n2';
 
 export const ORIGENES = [];
